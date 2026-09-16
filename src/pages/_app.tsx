@@ -4,6 +4,7 @@ import { CartProvider } from '@/context/CartContext';
 import type { AppProps } from 'next/app';
 import type { NextPage } from 'next';
 import Footer from '@/components/Footer';
+import MobileOrderBar from '@/components/MobileOrderBar';
 
 import { DefaultSeo } from 'next-seo'; // ajusta el path si está en otro lugar
 import SEO from '../../next-seo.config';
@@ -29,8 +30,9 @@ export default function App({ Component, pageProps }: AppPropsWithChrome) {
         ) : (
           <div className="min-h-screen flex flex-col">
             <Navbar />
-            <main className="flex-1">{page}</main>
+            <main className="flex-1 pb-20 md:pb-0">{page}</main>
             <Footer />
+            <MobileOrderBar />
           </div>
         )}
       </CartProvider>

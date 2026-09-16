@@ -6,9 +6,9 @@ const AniversarioBanner = () => {
     <Link
       href="/rifa"
       aria-label="Conoce la Rifa de Aniversario Lattia 2026"
-      className="block w-[90%] mx-auto py-6"
+      className="block w-[90%] mx-auto h-full py-6"
     >
-      <div className="relative w-full aspect-[8/3] rounded-2xl shadow-lg">
+      <div className="relative w-full h-full rounded-2xl shadow-lg">
         <div className="absolute inset-0 rounded-2xl overflow-hidden">
           <Image
             src="/assets/images/banners/aniversario-rifa.jpg"
