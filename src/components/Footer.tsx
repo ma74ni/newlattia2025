@@ -1,12 +1,18 @@
 import { Facebook, Instagram, Music, MapPin, Mail } from 'lucide-react'
 import Image from 'next/image'
+import { useEffect, useState } from 'react'
 
 const Footer = () => {
+  // El HTML se genera al compilar: el año se actualiza en el navegador para que
+  // no quede desfasado si cambia el año sin volver a publicar.
+  const [year, setYear] = useState(2026)
+  useEffect(() => setYear(new Date().getFullYear()), [])
+
   return (
     <footer className="bg-purpleDark text-white">
       <div className="h-1.5 w-full bg-gradient-to-r from-yellowDeep via-orangeMain to-purpleMain" />
 
-      <div className="px-6 py-12 md:py-16">
+      <div className="px-6 pt-12 pb-28 md:py-16">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-10 text-center md:text-left divide-y divide-white/10 md:divide-y-0">
           <div className="flex flex-col md:w-1/3 items-center md:items-start pb-8 md:pb-0">
             <Image
@@ -69,7 +75,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-10 border-t border-white/10 pt-6 text-center text-xs text-white/70">
-          <p>© 2025 Heladería Lattia. Todos los derechos reservados.</p>
+          <p>© {year} Heladería Lattia. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>
