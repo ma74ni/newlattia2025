@@ -1,6 +1,5 @@
 import { Facebook, Instagram, Music, MapPin, Mail } from 'lucide-react'
 import Image from 'next/image'
-import Link from 'next/link'
 
 const Footer = () => {
   return (
@@ -70,10 +69,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-10 border-t border-white/10 pt-6 text-center text-xs text-white/70">
-          <Link href="/rifa" className="underline hover:text-white">
-            Bases legales: Rifa de Aniversario 2026
-          </Link>
-          <p className="mt-2">© 2025 Heladería Lattia. Todos los derechos reservados.</p>
+          <p>© 2025 Heladería Lattia. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>

@@ -2,18 +2,17 @@
 
 import { useEffect, useState } from 'react'
 import Banner from './Banner'
-import AniversarioBanner from './AniversarioBanner'
 
 const AUTOPLAY_MS = 8000
 
-const slides = [AniversarioBanner, Banner]
+const slides = [Banner]
 
 const HomeCarousel = () => {
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
 
   useEffect(() => {
-    if (paused) return
+    if (paused || slides.length < 2) return
     const id = setInterval(() => {
       setIndex((i) => (i + 1) % slides.length)
     }, AUTOPLAY_MS)
@@ -41,7 +40,7 @@ const HomeCarousel = () => {
       </div>
 
       <div className="flex justify-center gap-2 pt-4 pb-6">
-        {slides.map((_, i) => (
+        {slides.length > 1 && slides.map((_, i) => (
           <button
             key={i}
             type="button"

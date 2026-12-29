@@ -6,7 +6,6 @@ import productos from '@/data/mockProducts.json';
 import articulo from '@/data/mockArticle.json';
 import HomeCarousel from '@/components/Home/HomeCarousel';
 import Featured from '@/components/Home/Featured';
-import ConfettiOnLoad from '@/components/ConfettiOnLoad';
 import ArticleBlog from '@/components/Home/ArticleBlog';
 
 const SOCIAL_LINKS = [
@@ -124,7 +123,6 @@ export default function Home() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(businessJsonLd) }}
         />
       </Head>
-      <ConfettiOnLoad />
       <section className="bg-gradient-to-b from-orangeMain to-yellowMain rounded-t-lg">
         <HomeCarousel />
       </section>
